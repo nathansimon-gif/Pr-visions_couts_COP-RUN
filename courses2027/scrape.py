@@ -22,7 +22,7 @@ CLASSIQUES = ['marathon-de-paris', 'semi-marathon-de-paris', 'les-20-km-de-paris
     'marseille-cassis', 'utmb', 'saintelyon', 'grand-raid-reunion', 'ecotrail-paris', 'ironman-nice',
     'festival-des-templiers', 'marathon-de-bordeaux', 'run-in-lyon', 'marathon-de-la-rochelle',
     'marathon-du-medoc', 'marathon-de-nantes', 'marathon-de-rennes', 'grand-raid-des-pyrenees',
-    'trail-du-mont-saint-michel', 'marathon-de-la-baie-du-mont-saint-michel', 'ironman-70-3-les-sables-dolonne-vendee',
+    'marathon-de-la-baie-du-mont-saint-michel', 'ironman-70-3-les-sables-dolonne-vendee',
     'maxi-race', 'marathon-international-de-toulouse-metropole', 'marathon-de-nice-cannes', 'harmonie-mutuelle-semi-de-paris',
     'adidas-10k-paris', 'les-foulees-de-l-assurance', 'trail-des-templiers']
 DEPTS_BZH = {'22', '29', '35', '56'}
@@ -45,7 +45,7 @@ def ext(u):
     if u.startswith('/external'):
         q = urllib.parse.parse_qs(urllib.parse.urlparse(u).query)
         return q.get('url', [None])[0]
-    return u
+    return BASE + u if u.startswith('/') else u
 
 def famille(disc):
     d = set(disc)
@@ -87,7 +87,7 @@ for slug, c in candidats.items():
         km = r.get('distance')
         km = round(km / 1000, 1) if km and r.get('distanceUnit') == 'meters' else km
         ep.append({'nom': r.get('formattedTitle') or r.get('name'), 'km': km, 'date': r.get('date'),
-                   'heure': r.get('time'), 'd+': r.get('elevationGain'), 'prix': r.get('minPrice'),
+                   'heure': r.get('time'), 'd+': r.get('elevationGain'), 'prix': round(r['minPrice'] / 100) if isinstance(r.get('minPrice'), (int, float)) else None,
                    'finishers': r.get('lastEditionFinisherCount'), 'inscription': ext(r.get('registrationUrl'))})
     if not ep: continue
     fmax = max([x['finishers'] or 0 for x in ep])
