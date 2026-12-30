@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Courses 2027</title>
-<meta name="claude:search" content="Calendrier des courses à pied 2027 : trails, courses sur route, triathlons et multisports du Finistère, plus les grandes courses de Bretagne et de France. On filtre par zone, type, mois ou nom, on garde ses favoris et on ouvre le lien d'inscription. Liste de cartes par mois avec dates, distances, prix et bande de fréquentation par mois, aux couleurs d'une carte marine.">
+<meta name="claude:search" content="Calendrier des courses à pied 2027 : trails, courses sur route, triathlons et multisports du Finistère, plus les grandes courses de Bretagne et de France. On filtre par zone, type, mois, nom ou inscriptions ouvertes, on garde ses favoris et on ouvre le lien d'inscription. Liste de cartes par mois avec dates, distances, prix et bande de fréquentation par mois, aux couleurs d'une carte marine.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
@@ -37,7 +37,7 @@ main{padding-top:8px;padding-bottom:48px}
 h2{font-size:24px;font-weight:800;margin:28px 0 10px;color:var(--brown)}
 .list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:12px}
 .c{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;display:grid;grid-template-columns:62px minmax(0,1fr);gap:4px 14px}
-.d{grid-row:span 3;text-align:center;border-right:1px solid var(--line);padding-right:10px}
+.d{grid-row:span 4;text-align:center;border-right:1px solid var(--line);padding-right:10px}
 .d b{display:block;font-size:30px;font-weight:800;line-height:1}
 .d span{font-size:13px;color:var(--soft)}
 .d em{display:block;font-style:normal;font-size:13px;color:var(--mag);font-weight:600;margin-top:4px}
@@ -48,6 +48,9 @@ h2{font-size:24px;font-weight:800;margin:28px 0 10px;color:var(--brown)}
 .meta{font-size:14px;color:var(--soft)}
 .tag{display:inline-block;font-size:13px;font-weight:600;padding:1px 8px;border-radius:999px;border:1px solid currentColor;margin-right:4px}
 .tba{color:var(--brown)}
+.ok{background:var(--mag);border-color:var(--mag);color:#fff}
+.full{background:var(--brown);border-color:var(--brown);color:#fff}
+.soon{color:var(--mag)}
 .ep{display:flex;flex-wrap:wrap;gap:4px;font-size:13px}
 .ep span{background:var(--sea);border-radius:6px;padding:2px 7px}
 .lk{grid-column:2;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;font-weight:600;margin-top:4px}
@@ -84,7 +87,7 @@ const TYPES=['Route','Trail','Multisport'];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const safe=u=>/^https?:\/\//i.test(u||'')?esc(u):'';
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
-const st=Object.assign({zones:['29'],types:[],mois:null,q:''},store.get('c27-filtres',{}));
+const st=Object.assign({zones:['29'],types:[],mois:null,q:'',open:false},store.get('c27-filtres',{}));
 let fav=new Set(store.get('c27-fav',[]));
 let data=[];
 const $=id=>document.getElementById(id);
@@ -94,11 +97,12 @@ const save=()=>store.set('c27-filtres',st);
 
 function chips(){
   $('zones').innerHTML=ZONES.map(([k,l])=>`<button class="chip" data-z="${k}" aria-pressed="${st.zones.includes(k)}">${l}${k==='fav'?' ('+fav.size+')':''}</button>`).join('');
-  $('types').innerHTML=TYPES.map(t=>`<button class="chip" data-t="${t}" aria-pressed="${st.types.includes(t)}">${t}</button>`).join('')+`<button class="chip" data-t="" aria-pressed="${!st.types.length}">Tous les types</button>`;
+  $('types').innerHTML=TYPES.map(t=>`<button class="chip" data-t="${t}" aria-pressed="${st.types.includes(t)}">${t}</button>`).join('')+`<button class="chip" data-t="" aria-pressed="${!st.types.length}">Tous les types</button><button class="chip" data-o="1" aria-pressed="${st.open}">Inscriptions ouvertes</button>`;
 }
 function match(c){
   if(st.zones.length){const z=st.zones.includes(c.portee)||(st.zones.includes('fav')&&fav.has(c.id));if(!z)return false}
   if(st.types.length&&!st.types.includes(c.type))return false;
+  if(st.open&&(c.inscr||{}).etat!=='ouvert')return false;
   if(st.q){const h=(c.nom+' '+c.ville+' '+c.dept+' '+c.region+' '+c.epreuves.map(e=>e.nom+' '+e.km+'km').join(' ')).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
     if(!st.q.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').split(/\s+/).every(w=>h.includes(w)))return false}
   return true;
@@ -108,10 +112,15 @@ function card(c){
   const j=Math.round((d-today)/864e5);
   const quand=j<0?'passée':j===0?"aujourd'hui":j<=60?'dans '+j+' j':'';
   const eps=c.epreuves.slice(0,8).map(e=>`<span>${e.km?esc(String(e.km).replace('.',','))+' km':esc(e.nom)}${e.prix?' · '+esc(e.prix)+' €':''}</span>`).join('')+(c.epreuves.length>8?`<span>+${c.epreuves.length-8}</span>`:'');
-  const ins=safe(c.inscription),site=safe(c.site),fiche=safe(c.fiche);
+  const I=c.inscr||{};
+  const ins=safe(I.lien||c.inscription),site=safe(c.site),fiche=safe(c.fiche);
+  const jm=s=>{const x=pd(s);return x.getDate()+' '+MOIS[x.getMonth()]+(x.getFullYear()!==2027?' '+x.getFullYear():'')};
+  const etat=I.etat==='ouvert'?`<span class="tag ok">Inscriptions ouvertes${I.remplissage?' · '+esc(I.remplissage)+' % rempli':''}</span>`:I.etat==='complet'?'<span class="tag full">Complet</span>':I.etat==='bientot'&&I.ouverture?`<span class="tag soon">Ouverture le ${esc(jm(I.ouverture))}</span>`:'';
+  const depuis=I.etat==='ouvert'&&I.ouverture?`&nbsp;· ouvertes depuis le ${esc(jm(I.ouverture))}`:'';
   return `<article class="c">
 <div class="d"><span>${JOURS[d.getDay()]}</span><b>${d.getDate()}</b><span>${MOIS[d.getMonth()]}${f?' → '+f.getDate():''}</span>${quand?`<em>${quand}</em>`:''}</div>
 <div class="t"><h3>${esc(c.nom)}</h3><button class="star" data-f="${esc(c.id)}" aria-pressed="${fav.has(c.id)}" aria-label="Favori">${fav.has(c.id)?'★':'☆'}</button></div>
+${etat?`<div class="meta">${etat}<span>${depuis}${I.source?'&nbsp;· via '+esc(I.source):''}</span></div>`:''}
 <div class="meta"><span class="tag">${esc(c.type)}</span>${c.statut==='tba'?'<span class="tag tba">Date à confirmer</span>':''}${esc(c.ville)}${c.dept?' ('+esc(c.dept)+')':''}${c.finishers?' · '+esc(c.finishers.toLocaleString('fr-FR'))+' arrivants en 2026':''}</div>
 <div class="ep">${eps}</div>
 <div class="lk">${ins?`<a href="${ins}" target="_blank" rel="noopener">S'inscrire</a>`:''}${site?`<a href="${site}" target="_blank" rel="noopener">Site</a>`:''}${fiche?`<a href="${fiche}" target="_blank" rel="noopener">Fiche détaillée</a>`:''}</div>
@@ -133,6 +142,7 @@ document.addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b)return;
   if(b.dataset.z){const z=b.dataset.z;st.zones=st.zones.includes(z)?st.zones.filter(x=>x!==z):[...st.zones,z]}
   else if('t' in b.dataset){const t=b.dataset.t;st.types=!t?[]:st.types.includes(t)?st.types.filter(x=>x!==t):[...st.types,t]}
+  else if(b.dataset.o){st.open=!st.open}
   else if(b.dataset.m){const m=+b.dataset.m;st.mois=st.mois===m?null:m}
   else if(b.dataset.f){const id=b.dataset.f;fav.has(id)?fav.delete(id):fav.add(id);store.set('c27-fav',[...fav])}
   else return;
@@ -145,7 +155,7 @@ fetch('data.json').then(r=>r.json()).then(j=>{
   const n=k=>data.filter(c=>c.portee===k).length;
   const m=pd(j.maj);
   $('sub').textContent=`${n('29')} courses dans le Finistère, ${n('bzh')} grandes courses ailleurs en Bretagne, ${n('fr')} en France · mis à jour le ${m.getDate()} ${MOISL[m.getMonth()].toLowerCase()} ${m.getFullYear()}`;
-  $('foot').innerHTML=`Données : <a href="https://www.finishers.com" target="_blank" rel="noopener">Finishers</a>, mises à jour chaque lundi. Une date « à confirmer » est estimée à partir de l'édition précédente : vérifie sur le site de l'organisateur avant de t'inscrire. Les favoris restent dans ce navigateur.`;
+  $('foot').innerHTML=`Données : <a href="https://www.finishers.com" target="_blank" rel="noopener">Finishers</a>, mises à jour chaque lundi. Une date « à confirmer » est estimée à partir de l'édition précédente : vérifie sur le site de l'organisateur avant de t'inscrire. L'état des inscriptions vient de Klikego / Breizh Chrono et des réservations Finishers : il n'est connu que pour une partie des courses, et la date d'ouverture seulement quand l'organisateur l'indique. Les favoris restent dans ce navigateur.`;
   render();
 }).catch(()=>{$('out').innerHTML='<p class="empty">Le calendrier n\'a pas pu être chargé. Recharge la page.</p>'});
 }

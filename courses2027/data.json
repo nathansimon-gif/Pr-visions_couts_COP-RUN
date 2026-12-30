@@ -44,7 +44,8 @@
 "finishers": 200,
 "fiche": "https://www.finishers.com/course/entre-chien-et-loup-1",
 "lat": 48.4793959,
-"lng": -3.7937998
+"lng": -3.7937998,
+"inscr": null
 },
 {
 "id": "les-foulees-douarnenistes",
@@ -88,7 +89,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/les-foulees-douarnenistes",
 "lat": 48.093228,
-"lng": -4.328619
+"lng": -4.328619,
+"inscr": null
 },
 {
 "id": "rurban-noz-trail-de-daoulas",
@@ -153,7 +155,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/rurban-noz-trail-de-daoulas",
 "lat": 48.36088,
-"lng": -4.25976
+"lng": -4.25976,
+"inscr": null
 },
 {
 "id": "in-trail-xperience",
@@ -207,7 +210,15 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/in-trail-xperience",
 "lat": 47.9887483,
-"lng": -4.1121142
+"lng": -4.1121142,
+"inscr": {
+"etat": "ouvert",
+"ouverture": null,
+"remplissage": null,
+"prix_min": null,
+"lien": "https://www.finishers.com/book/event/JBYcy",
+"source": "Finishers"
+}
 },
 {
 "id": "les-metropolitaines",
@@ -261,7 +272,8 @@
 "finishers": 2000,
 "fiche": "https://www.finishers.com/course/les-metropolitaines",
 "lat": 48.153561,
-"lng": -1.683146
+"lng": -1.683146,
+"inscr": null
 },
 {
 "id": "les-foulees-de-la-baie-de-guisseny",
@@ -295,7 +307,60 @@
 "finishers": 800,
 "fiche": "https://www.finishers.com/course/les-foulees-de-la-baie-de-guisseny",
 "lat": 48.633778,
-"lng": -4.411195
+"lng": -4.411195,
+"inscr": null
+},
+{
+"id": "tout-betton-court",
+"nom": "Tout Betton Court",
+"debut": "2027-01-31",
+"fin": "2027-01-31",
+"statut": "confirmed",
+"ville": "Betton",
+"dept": "35",
+"region": "Bretagne",
+"portee": "bzh",
+"type": "Route",
+"disciplines": [
+"road"
+],
+"epreuves": [
+{
+"nom": "Course sur route 10 km",
+"km": 10.0,
+"date": "2027-02-02",
+"heure": null,
+"d+": null,
+"prix": null,
+"finishers": 1000,
+"inscription": null
+},
+{
+"nom": "Course sur route 5 km",
+"km": 5.0,
+"date": "2027-02-02",
+"heure": null,
+"d+": null,
+"prix": null,
+"finishers": 200,
+"inscription": null
+}
+],
+"site": "http://www.toutbettoncourt.com/",
+"inscription": null,
+"facebook": "https://www.facebook.com/ToutBettonCourt/",
+"finishers": 1000,
+"fiche": "https://www.finishers.com/course/tout-betton-court",
+"lat": 48.16309039999999,
+"lng": -1.6380143,
+"inscr": {
+"etat": "complet",
+"ouverture": null,
+"remplissage": null,
+"prix_min": null,
+"lien": "https://www.klikego.com/event/1226779614109-20",
+"source": "Klikego"
+}
 },
 {
 "id": "course-au-large",
@@ -359,7 +424,8 @@
 "finishers": 600,
 "fiche": "https://www.finishers.com/course/course-au-large",
 "lat": 47.893746,
-"lng": -4.011527000000001
+"lng": -4.011527000000001,
+"inscr": null
 },
 {
 "id": "tour-de-guip",
@@ -423,51 +489,15 @@
 "finishers": 300,
 "fiche": "https://www.finishers.com/course/tour-de-guip",
 "lat": 48.4476378,
-"lng": -4.417832400000001
-},
-{
-"id": "tout-betton-court",
-"nom": "Tout Betton Court",
-"debut": "2027-02-02",
-"fin": "2027-02-02",
-"statut": "tba",
-"ville": "Betton",
-"dept": "35",
-"region": "Bretagne",
-"portee": "bzh",
-"type": "Route",
-"disciplines": [
-"road"
-],
-"epreuves": [
-{
-"nom": "Course sur route 10 km",
-"km": 10.0,
-"date": "2027-02-02",
-"heure": null,
-"d+": null,
-"prix": null,
-"finishers": 1000,
-"inscription": null
-},
-{
-"nom": "Course sur route 5 km",
-"km": 5.0,
-"date": "2027-02-02",
-"heure": null,
-"d+": null,
-"prix": null,
-"finishers": 200,
-"inscription": null
+"lng": -4.417832400000001,
+"inscr": {
+"etat": "ouvert",
+"ouverture": null,
+"remplissage": 82,
+"prix_min": 12.0,
+"lien": "https://www.klikego.com/event/1628977837201-7",
+"source": "Klikego"
 }
-],
-"site": "http://www.toutbettoncourt.com/",
-"inscription": null,
-"facebook": "https://www.facebook.com/ToutBettonCourt/",
-"finishers": 1000,
-"fiche": "https://www.finishers.com/course/tout-betton-court",
-"lat": 48.16309039999999,
-"lng": -1.6380143
 },
 {
 "id": "trail-du-glazig",
@@ -582,7 +612,68 @@
 "finishers": 700,
 "fiche": "https://www.finishers.com/course/trail-du-glazig",
 "lat": 48.630489,
-"lng": -2.8693199
+"lng": -2.8693199,
+"inscr": {
+"etat": "ouvert",
+"ouverture": null,
+"remplissage": 84,
+"prix_min": 9.0,
+"lien": "https://www.klikego.com/event/1352933103191-17",
+"source": "Klikego"
+}
+},
+{
+"id": "foulees-landerneennes",
+"nom": "Foulées Landernéennes",
+"debut": "2027-02-07",
+"fin": "2027-02-07",
+"statut": "confirmed",
+"ville": "Landerneau",
+"dept": "29",
+"region": "Bretagne",
+"portee": "29",
+"type": "Trail",
+"disciplines": [
+"road",
+"trail"
+],
+"epreuves": [
+{
+"nom": "Course sur route 15 km",
+"km": 15.0,
+"date": "2027-06-02",
+"heure": null,
+"d+": null,
+"prix": null,
+"finishers": 0,
+"inscription": null
+},
+{
+"nom": "Trail 6 km",
+"km": 6.0,
+"date": "2027-06-02",
+"heure": null,
+"d+": null,
+"prix": null,
+"finishers": 100,
+"inscription": null
+}
+],
+"site": "https://footinglanderneen.wixsite.com/footing",
+"inscription": null,
+"facebook": "https://www.facebook.com/Footing-Landern%C3%A9en-102171641278565",
+"finishers": 100,
+"fiche": "https://www.finishers.com/course/foulees-landerneennes",
+"lat": 48.4536826,
+"lng": -4.2564215,
+"inscr": {
+"etat": "complet",
+"ouverture": null,
+"remplissage": null,
+"prix_min": null,
+"lien": "https://www.klikego.com/event/1577693427059-8",
+"source": "Klikego"
+}
 },
 {
 "id": "trail-de-trevarez",
@@ -636,7 +727,8 @@
 "finishers": 300,
 "fiche": "https://www.finishers.com/course/trail-de-trevarez",
 "lat": 48.187001,
-"lng": -3.81297
+"lng": -3.81297,
+"inscr": null
 },
 {
 "id": "la-morlaisienne",
@@ -690,7 +782,8 @@
 "finishers": 100,
 "fiche": "https://www.finishers.com/course/la-morlaisienne",
 "lat": 48.5765567,
-"lng": -3.8252125
+"lng": -3.8252125,
+"inscr": null
 },
 {
 "id": "semi-10k-running-pays-de-lorient",
@@ -734,51 +827,15 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/semi-10k-running-pays-de-lorient",
 "lat": 47.855299,
-"lng": -3.383736
-},
-{
-"id": "intrail-muros",
-"nom": "Intrail-Muros",
-"debut": "2027-02-15",
-"fin": "2027-02-15",
-"statut": "tba",
-"ville": "Saint-Malo",
-"dept": "35",
-"region": "Bretagne",
-"portee": "bzh",
-"type": "Trail",
-"disciplines": [
-"trail"
-],
-"epreuves": [
-{
-"nom": "Trail 12 km",
-"km": 12.0,
-"date": "2027-02-15",
-"heure": null,
-"d+": null,
-"prix": null,
-"finishers": 5000,
-"inscription": null
-},
-{
-"nom": "Challenge entreprises",
-"km": 12.0,
-"date": "2027-02-15",
-"heure": null,
-"d+": null,
-"prix": null,
-"finishers": 0,
-"inscription": null
+"lng": -3.383736,
+"inscr": {
+"etat": "complet",
+"ouverture": "2026-10-15",
+"remplissage": null,
+"prix_min": null,
+"lien": "https://www.klikego.com/event/1776796331243-3",
+"source": "Klikego"
 }
-],
-"site": "https://www.intrailmuros.com/",
-"inscription": null,
-"facebook": "https://www.facebook.com/intrail.muros/",
-"finishers": 5000,
-"fiche": "https://www.finishers.com/course/intrail-muros",
-"lat": 48.649337,
-"lng": -2.025674
 },
 {
 "id": "les-foulees-guengat",
@@ -843,7 +900,8 @@
 "finishers": 300,
 "fiche": "https://www.finishers.com/course/les-foulees-guengat",
 "lat": 48.041694,
-"lng": -4.204848999999999
+"lng": -4.204848999999999,
+"inscr": null
 },
 {
 "id": "trail-de-saint-alouarn",
@@ -887,7 +945,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/trail-de-saint-alouarn",
 "lat": 48.041694,
-"lng": -4.204848999999999
+"lng": -4.204848999999999,
+"inscr": null
 },
 {
 "id": "boucles-du-steir",
@@ -922,7 +981,8 @@
 "finishers": 500,
 "fiche": "https://www.finishers.com/course/boucles-du-steir",
 "lat": 47.9887483,
-"lng": -4.1121142
+"lng": -4.1121142,
+"inscr": null
 },
 {
 "id": "semi-marathon-de-ploermel",
@@ -956,7 +1016,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/semi-marathon-de-ploermel",
 "lat": 47.9291429,
-"lng": -2.3964936
+"lng": -2.3964936,
+"inscr": null
 },
 {
 "id": "semi-marathon-du-finistere",
@@ -1001,14 +1062,119 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/semi-marathon-du-finistere",
 "lat": 48.22536299999999,
-"lng": -4.370337
+"lng": -4.370337,
+"inscr": {
+"etat": "ouvert",
+"ouverture": null,
+"remplissage": null,
+"prix_min": null,
+"lien": "https://www.finishers.com/book/event/pzmqU",
+"source": "Finishers"
+}
+},
+{
+"id": "duathlon-des-collines-bleues",
+"nom": "Duathlon des Collines Bleues",
+"debut": "2027-02-28",
+"fin": "2027-02-28",
+"statut": "tba",
+"ville": "Port-Launay",
+"dept": "29",
+"region": "Bretagne",
+"portee": "29",
+"type": "Multisport",
+"disciplines": [
+"duathlon"
+],
+"epreuves": [
+{
+"nom": "Duathlon S",
+"km": 27.5,
+"date": "2027-02-28",
+"heure": null,
+"d+": null,
+"prix": null,
+"finishers": 0,
+"inscription": null
+},
+{
+"nom": "Duathlon XS",
+"km": 13.8,
+"date": "2027-02-28",
+"heure": null,
+"d+": null,
+"prix": null,
+"finishers": 0,
+"inscription": null
+}
+],
+"site": null,
+"inscription": null,
+"facebook": "https://www.facebook.com/triathlonchateaulin/?locale=fr_FR",
+"finishers": null,
+"fiche": "https://www.finishers.com/course/duathlon-des-collines-bleues",
+"lat": 48.21522,
+"lng": -4.07342,
+"inscr": null
+},
+{
+"id": "semi-de-saint-gilles",
+"nom": "Foulées Saint-Gilloises",
+"debut": "2027-02-28",
+"fin": "2027-02-28",
+"statut": "tba",
+"ville": "Saint-Gilles",
+"dept": "35",
+"region": "Bretagne",
+"portee": "bzh",
+"type": "Route",
+"disciplines": [
+"road"
+],
+"epreuves": [
+{
+"nom": "Semi-Marathon de Saint Gilles",
+"km": 21.1,
+"date": "2027-02-28",
+"heure": null,
+"d+": null,
+"prix": null,
+"finishers": 900,
+"inscription": null
+},
+{
+"nom": "Course populaire ",
+"km": 7.6,
+"date": "2027-02-28",
+"heure": null,
+"d+": null,
+"prix": null,
+"finishers": 300,
+"inscription": null
+}
+],
+"site": "http://coursapiedstgilles.free.fr/?fbclid=IwAR0VXjLyvtD4AN8H4p1PWJfqNxJNfWM0qO6J36KIqiN2rhaXqj6jO1B7cXg",
+"inscription": null,
+"facebook": "https://www.facebook.com/fouleesSaint.Gilloises35",
+"finishers": 900,
+"fiche": "https://www.finishers.com/course/semi-de-saint-gilles",
+"lat": 48.154936,
+"lng": -1.828955,
+"inscr": {
+"etat": "ouvert",
+"ouverture": "2026-12-13",
+"remplissage": 90,
+"prix_min": null,
+"lien": "https://www.klikego.com/event/1260829885238-17",
+"source": "Klikego"
+}
 },
 {
 "id": "ultra-tour-des-cotes-d-armor",
 "nom": "Ultra Tour des Côtes d'Armor",
-"debut": "2027-02-21",
-"fin": "2027-02-21",
-"statut": "tba",
+"debut": "2027-02-28",
+"fin": "2027-02-28",
+"statut": "confirmed",
 "ville": "Lannion",
 "dept": "22",
 "region": "Bretagne",
@@ -1085,95 +1251,15 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/ultra-tour-des-cotes-d-armor",
 "lat": 48.732084,
-"lng": -3.459144
-},
-{
-"id": "duathlon-des-collines-bleues",
-"nom": "Duathlon des Collines Bleues",
-"debut": "2027-02-28",
-"fin": "2027-02-28",
-"statut": "tba",
-"ville": "Port-Launay",
-"dept": "29",
-"region": "Bretagne",
-"portee": "29",
-"type": "Multisport",
-"disciplines": [
-"duathlon"
-],
-"epreuves": [
-{
-"nom": "Duathlon S",
-"km": 27.5,
-"date": "2027-02-28",
-"heure": null,
-"d+": null,
-"prix": null,
-"finishers": 0,
-"inscription": null
-},
-{
-"nom": "Duathlon XS",
-"km": 13.8,
-"date": "2027-02-28",
-"heure": null,
-"d+": null,
-"prix": null,
-"finishers": 0,
-"inscription": null
+"lng": -3.459144,
+"inscr": {
+"etat": "ouvert",
+"ouverture": null,
+"remplissage": null,
+"prix_min": 3.0,
+"lien": "https://www.klikego.com/event/1536975359188-25",
+"source": "Klikego"
 }
-],
-"site": null,
-"inscription": null,
-"facebook": "https://www.facebook.com/triathlonchateaulin/?locale=fr_FR",
-"finishers": null,
-"fiche": "https://www.finishers.com/course/duathlon-des-collines-bleues",
-"lat": 48.21522,
-"lng": -4.07342
-},
-{
-"id": "semi-de-saint-gilles",
-"nom": "Foulées Saint-Gilloises",
-"debut": "2027-02-28",
-"fin": "2027-02-28",
-"statut": "tba",
-"ville": "Saint-Gilles",
-"dept": "35",
-"region": "Bretagne",
-"portee": "bzh",
-"type": "Route",
-"disciplines": [
-"road"
-],
-"epreuves": [
-{
-"nom": "Semi-Marathon de Saint Gilles",
-"km": 21.1,
-"date": "2027-02-28",
-"heure": null,
-"d+": null,
-"prix": null,
-"finishers": 900,
-"inscription": null
-},
-{
-"nom": "Course populaire ",
-"km": 7.6,
-"date": "2027-02-28",
-"heure": null,
-"d+": null,
-"prix": null,
-"finishers": 300,
-"inscription": null
-}
-],
-"site": "http://coursapiedstgilles.free.fr/?fbclid=IwAR0VXjLyvtD4AN8H4p1PWJfqNxJNfWM0qO6J36KIqiN2rhaXqj6jO1B7cXg",
-"inscription": null,
-"facebook": "https://www.facebook.com/fouleesSaint.Gilloises35",
-"finishers": 900,
-"fiche": "https://www.finishers.com/course/semi-de-saint-gilles",
-"lat": 48.154936,
-"lng": -1.828955
 },
 {
 "id": "trail-du-cap-sizun-pointe-du-raz",
@@ -1227,7 +1313,60 @@
 "finishers": 400,
 "fiche": "https://www.finishers.com/course/trail-du-cap-sizun-pointe-du-raz",
 "lat": 48.048099,
-"lng": -4.647568
+"lng": -4.647568,
+"inscr": null
+},
+{
+"id": "intrail-muros",
+"nom": "Intrail-Muros",
+"debut": "2027-03-06",
+"fin": "2027-03-06",
+"statut": "confirmed",
+"ville": "Saint-Malo",
+"dept": "35",
+"region": "Bretagne",
+"portee": "bzh",
+"type": "Trail",
+"disciplines": [
+"trail"
+],
+"epreuves": [
+{
+"nom": "Trail 12 km",
+"km": 12.0,
+"date": "2027-02-15",
+"heure": null,
+"d+": null,
+"prix": null,
+"finishers": 5000,
+"inscription": null
+},
+{
+"nom": "Challenge entreprises",
+"km": 12.0,
+"date": "2027-02-15",
+"heure": null,
+"d+": null,
+"prix": null,
+"finishers": 0,
+"inscription": null
+}
+],
+"site": "https://www.intrailmuros.com/",
+"inscription": null,
+"facebook": "https://www.facebook.com/intrail.muros/",
+"finishers": 5000,
+"fiche": "https://www.finishers.com/course/intrail-muros",
+"lat": 48.649337,
+"lng": -2.025674,
+"inscr": {
+"etat": "complet",
+"ouverture": "2026-10-28",
+"remplissage": null,
+"prix_min": null,
+"lien": "https://www.klikego.com/event/1413880064129-22",
+"source": "Klikego"
+}
 },
 {
 "id": "carnac-atlantik-run",
@@ -1281,7 +1420,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/carnac-atlantik-run",
 "lat": 47.58433,
-"lng": -3.07872
+"lng": -3.07872,
+"inscr": null
 },
 {
 "id": "semi-marathon-de-paris",
@@ -1315,7 +1455,8 @@
 "finishers": 45000,
 "fiche": "https://www.finishers.com/course/semi-marathon-de-paris",
 "lat": 48.85837009999999,
-"lng": 2.2944813
+"lng": 2.2944813,
+"inscr": null
 },
 {
 "id": "raid-de-la-cote-de-granit",
@@ -1359,7 +1500,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/raid-de-la-cote-de-granit",
 "lat": 48.77309,
-"lng": -3.51735
+"lng": -3.51735,
+"inscr": null
 },
 {
 "id": "run-a-l-orient",
@@ -1413,7 +1555,15 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/run-a-l-orient",
 "lat": 47.74817,
-"lng": -3.37177
+"lng": -3.37177,
+"inscr": {
+"etat": "ouvert",
+"ouverture": null,
+"remplissage": 62,
+"prix_min": null,
+"lien": "https://www.klikego.com/event/1398800411241-25",
+"source": "Klikego"
+}
 },
 {
 "id": "douarnenez-urban-trail",
@@ -1467,7 +1617,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/douarnenez-urban-trail",
 "lat": 48.093228,
-"lng": -4.328619
+"lng": -4.328619,
+"inscr": null
 },
 {
 "id": "trail-des-vallees",
@@ -1551,7 +1702,8 @@
 "finishers": 100,
 "fiche": "https://www.finishers.com/course/trail-des-vallees",
 "lat": 48.44699,
-"lng": -1.91369
+"lng": -1.91369,
+"inscr": null
 },
 {
 "id": "ecotrail-paris",
@@ -1645,7 +1797,15 @@
 "finishers": 3000,
 "fiche": "https://www.finishers.com/course/ecotrail-paris",
 "lat": 48.85837009999999,
-"lng": 2.2944813
+"lng": 2.2944813,
+"inscr": {
+"etat": "ouvert",
+"ouverture": null,
+"remplissage": null,
+"prix_min": null,
+"lien": "https://www.finishers.com/book/event/C64Rk",
+"source": "Finishers"
+}
 },
 {
 "id": "corrida-de-landerneau",
@@ -1689,7 +1849,64 @@
 "finishers": 600,
 "fiche": "https://www.finishers.com/course/corrida-de-landerneau",
 "lat": 48.4536826,
-"lng": -4.2564215
+"lng": -4.2564215,
+"inscr": null
+},
+{
+"id": "la-lampaulaise",
+"nom": "La Lampaulaise",
+"debut": "2027-03-21",
+"fin": "2027-03-21",
+"statut": "confirmed",
+"ville": "Lampaul-Plouarzel",
+"dept": "29",
+"region": "Bretagne",
+"portee": "29",
+"type": "Trail",
+"disciplines": [
+"trail",
+"walking"
+],
+"epreuves": [
+{
+"nom": "Trail 27 km",
+"km": 27.0,
+"date": "2027-03-28",
+"heure": null,
+"d+": 500,
+"prix": null,
+"finishers": 0,
+"inscription": null
+},
+{
+"nom": "Trail 16 km",
+"km": 16.0,
+"date": "2027-03-28",
+"heure": null,
+"d+": 300,
+"prix": null,
+"finishers": 200,
+"inscription": null
+},
+{
+"nom": "Trail 9 km",
+"km": 9.0,
+"date": "2027-03-28",
+"heure": null,
+"d+": 150,
+"prix": null,
+"finishers": 200,
+"inscription": null
+}
+],
+"site": "https://lalampaulaise-trails.jimdofree.com/",
+"inscription": null,
+"facebook": "https://www.facebook.com/profile.php?id=100057544715140",
+"finishers": 200,
+"fiche": "https://www.finishers.com/course/la-lampaulaise",
+"lat": 48.447681,
+"lng": -4.76093,
+"inscr": null
 },
 {
 "id": "semi-marathon-locronan-plogonnec-quimper",
@@ -1733,7 +1950,8 @@
 "finishers": 2000,
 "fiche": "https://www.finishers.com/course/semi-marathon-locronan-plogonnec-quimper",
 "lat": 47.9887483,
-"lng": -4.1121142
+"lng": -4.1121142,
+"inscr": null
 },
 {
 "id": "tkb-trail-du-kreiz-breizh",
@@ -1797,7 +2015,8 @@
 "finishers": 300,
 "fiche": "https://www.finishers.com/course/tkb-trail-du-kreiz-breizh",
 "lat": 48.066152,
-"lng": -2.967056
+"lng": -2.967056,
+"inscr": null
 },
 {
 "id": "la-henvicoise",
@@ -1841,7 +2060,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/la-henvicoise",
 "lat": 48.6282735,
-"lng": -3.950168
+"lng": -3.950168,
+"inscr": null
 },
 {
 "id": "la-moussterlinoise",
@@ -1875,7 +2095,8 @@
 "finishers": 300,
 "fiche": "https://www.finishers.com/course/la-moussterlinoise",
 "lat": 47.893746,
-"lng": -4.011527000000001
+"lng": -4.011527000000001,
+"inscr": null
 },
 {
 "id": "trail-des-cerises",
@@ -1919,7 +2140,8 @@
 "finishers": 100,
 "fiche": "https://www.finishers.com/course/trail-des-cerises",
 "lat": 48.619499,
-"lng": -3.674026
+"lng": -3.674026,
+"inscr": null
 },
 {
 "id": "color-run-iae-brest-3",
@@ -1953,7 +2175,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/color-run-iae-brest-3",
 "lat": 48.390394,
-"lng": -4.486076
+"lng": -4.486076,
+"inscr": null
 },
 {
 "id": "hermine-trail-taw",
@@ -2017,62 +2240,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/hermine-trail-taw",
 "lat": 48.57128,
-"lng": -4.41952
-},
-{
-"id": "la-lampaulaise",
-"nom": "La Lampaulaise",
-"debut": "2027-03-28",
-"fin": "2027-03-28",
-"statut": "tba",
-"ville": "Lampaul-Plouarzel",
-"dept": "29",
-"region": "Bretagne",
-"portee": "29",
-"type": "Trail",
-"disciplines": [
-"trail",
-"walking"
-],
-"epreuves": [
-{
-"nom": "Trail 27 km",
-"km": 27.0,
-"date": "2027-03-28",
-"heure": null,
-"d+": 500,
-"prix": null,
-"finishers": 0,
-"inscription": null
-},
-{
-"nom": "Trail 16 km",
-"km": 16.0,
-"date": "2027-03-28",
-"heure": null,
-"d+": 300,
-"prix": null,
-"finishers": 200,
-"inscription": null
-},
-{
-"nom": "Trail 9 km",
-"km": 9.0,
-"date": "2027-03-28",
-"heure": null,
-"d+": 150,
-"prix": null,
-"finishers": 200,
-"inscription": null
-}
-],
-"site": "https://lalampaulaise-trails.jimdofree.com/",
-"inscription": null,
-"facebook": "https://www.facebook.com/profile.php?id=100057544715140",
-"finishers": 200,
-"fiche": "https://www.finishers.com/course/la-lampaulaise",
-"lat": 48.447681,
-"lng": -4.76093
+"lng": -4.41952,
+"inscr": null
 },
 {
 "id": "la-solidaire-de-brest",
@@ -2157,7 +2326,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/la-solidaire-de-brest",
 "lat": 48.4015035,
-"lng": -4.3821411
+"lng": -4.3821411,
+"inscr": null
 },
 {
 "id": "trail-de-laber-warch",
@@ -2231,7 +2401,8 @@
 "finishers": 600,
 "fiche": "https://www.finishers.com/course/trail-de-laber-warch",
 "lat": 48.56401899999999,
-"lng": -4.337081
+"lng": -4.337081,
+"inscr": null
 },
 {
 "id": "100-km-de-bretagne",
@@ -2285,7 +2456,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/100-km-de-bretagne",
 "lat": 47.9346125,
-"lng": -1.6590106
+"lng": -1.6590106,
+"inscr": null
 },
 {
 "id": "marathon-de-paris",
@@ -2329,7 +2501,8 @@
 "finishers": 47000,
 "fiche": "https://www.finishers.com/course/marathon-de-paris",
 "lat": 48.85837009999999,
-"lng": 2.2944813
+"lng": 2.2944813,
+"inscr": null
 },
 {
 "id": "trail-la-trace",
@@ -2403,7 +2576,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/trail-la-trace",
 "lat": 47.85874210000001,
-"lng": -3.8774171
+"lng": -3.8774171,
+"inscr": null
 },
 {
 "id": "ar-meilhou-glaz-trail",
@@ -2447,7 +2621,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/ar-meilhou-glaz-trail",
 "lat": 47.9887483,
-"lng": -4.1121142
+"lng": -4.1121142,
+"inscr": null
 },
 {
 "id": "semi-marathon-de-liffre",
@@ -2481,7 +2656,8 @@
 "finishers": 1000,
 "fiche": "https://www.finishers.com/course/semi-marathon-de-liffre",
 "lat": 48.2167695,
-"lng": -1.5029406
+"lng": -1.5029406,
+"inscr": null
 },
 {
 "id": "grand-trail-des-vallons-de-la-vilaine",
@@ -2536,7 +2712,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/grand-trail-des-vallons-de-la-vilaine",
 "lat": 47.978808,
-"lng": -1.721638
+"lng": -1.721638,
+"inscr": null
 },
 {
 "id": "la-foulee-verte",
@@ -2581,7 +2758,8 @@
 "finishers": 200,
 "fiche": "https://www.finishers.com/course/la-foulee-verte",
 "lat": 48.536682,
-"lng": -4.311663
+"lng": -4.311663,
+"inscr": null
 },
 {
 "id": "runinsa-orange",
@@ -2615,7 +2793,8 @@
 "finishers": 100,
 "fiche": "https://www.finishers.com/course/runinsa-orange",
 "lat": 48.1143843,
-"lng": -1.6694938
+"lng": -1.6694938,
+"inscr": null
 },
 {
 "id": "brest-urban-trail",
@@ -2699,7 +2878,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/brest-urban-trail",
 "lat": 48.390394,
-"lng": -4.486076
+"lng": -4.486076,
+"inscr": null
 },
 {
 "id": "breizh-oxygene-trail",
@@ -2753,7 +2933,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/breizh-oxygene-trail",
 "lat": 48.51392,
-"lng": -4.21264
+"lng": -4.21264,
+"inscr": null
 },
 {
 "id": "bretagne-ultra-trail",
@@ -2807,7 +2988,8 @@
 "finishers": 300,
 "fiche": "https://www.finishers.com/course/bretagne-ultra-trail",
 "lat": 47.795818,
-"lng": -3.58491
+"lng": -3.58491,
+"inscr": null
 },
 {
 "id": "marathon-de-nantes",
@@ -2871,7 +3053,8 @@
 "finishers": 5000,
 "fiche": "https://www.finishers.com/course/marathon-de-nantes",
 "lat": 47.21627489999999,
-"lng": -1.5487708
+"lng": -1.5487708,
+"inscr": null
 },
 {
 "id": "marathon-du-lac-d-annecy",
@@ -2945,7 +3128,8 @@
 "finishers": 3000,
 "fiche": "https://www.finishers.com/course/marathon-du-lac-d-annecy",
 "lat": 45.8992115,
-"lng": 6.131265099999999
+"lng": 6.131265099999999,
+"inscr": null
 },
 {
 "id": "triathlon-de-coetquidan",
@@ -2999,7 +3183,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/triathlon-de-coetquidan",
 "lat": 47.9077566,
-"lng": -2.1407765
+"lng": -2.1407765,
+"inscr": null
 },
 {
 "id": "rennes-urban-trail",
@@ -3053,7 +3238,8 @@
 "finishers": 2000,
 "fiche": "https://www.finishers.com/course/rennes-urban-trail",
 "lat": 48.1143843,
-"lng": -1.6694938
+"lng": -1.6694938,
+"inscr": null
 },
 {
 "id": "trail-de-la-salamandre",
@@ -3107,7 +3293,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/trail-de-la-salamandre",
 "lat": 48.04307,
-"lng": -4.32737
+"lng": -4.32737,
+"inscr": null
 },
 {
 "id": "trail-de-plouguin",
@@ -3151,7 +3338,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/trail-de-plouguin",
 "lat": 48.545651,
-"lng": -4.612355
+"lng": -4.612355,
+"inscr": null
 },
 {
 "id": "trail-des-abers",
@@ -3188,7 +3376,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/trail-des-abers",
 "lat": 48.5344,
-"lng": -4.37243
+"lng": -4.37243,
+"inscr": null
 },
 {
 "id": "la-boharsienne",
@@ -3252,7 +3441,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/la-boharsienne",
 "lat": 48.4356352,
-"lng": -4.5062034
+"lng": -4.5062034,
+"inscr": null
 },
 {
 "id": "landes-et-bruyeres",
@@ -3308,7 +3498,8 @@
 "finishers": 1000,
 "fiche": "https://www.finishers.com/course/landes-et-bruyeres",
 "lat": 48.6290369,
-"lng": -2.465645
+"lng": -2.465645,
+"inscr": null
 },
 {
 "id": "triathlon-du-pays-de-rance",
@@ -3403,7 +3594,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/triathlon-du-pays-de-rance",
 "lat": 48.47511,
-"lng": -2.01976
+"lng": -2.01976,
+"inscr": null
 },
 {
 "id": "ultra-trail-des-monts-darree",
@@ -3467,7 +3659,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/ultra-trail-des-monts-darree",
 "lat": 48.41379300000001,
-"lng": -3.954726
+"lng": -3.954726,
+"inscr": null
 },
 {
 "id": "la-passagere",
@@ -3521,7 +3714,8 @@
 "finishers": 1000,
 "fiche": "https://www.finishers.com/course/la-passagere",
 "lat": 48.649337,
-"lng": -2.025674
+"lng": -2.025674,
+"inscr": null
 },
 {
 "id": "triathlon-de-broceliande",
@@ -3565,7 +3759,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/triathlon-de-broceliande",
 "lat": 48.1292959,
-"lng": -2.033727
+"lng": -2.033727,
+"inscr": null
 },
 {
 "id": "trail-de-lelorn",
@@ -3619,7 +3814,8 @@
 "finishers": 100,
 "fiche": "https://www.finishers.com/course/trail-de-lelorn",
 "lat": 48.4723925,
-"lng": -4.2035195
+"lng": -4.2035195,
+"inscr": null
 },
 {
 "id": "endu-rance-trail-des-corsaires",
@@ -3653,7 +3849,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/endu-rance-trail-des-corsaires",
 "lat": 48.65445,
-"lng": -2.33272
+"lng": -2.33272,
+"inscr": null
 },
 {
 "id": "trail-du-nivot",
@@ -3707,7 +3904,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/trail-du-nivot",
 "lat": 48.27701099999999,
-"lng": -4.048662999999999
+"lng": -4.048662999999999,
+"inscr": null
 },
 {
 "id": "swimrun-au-pays-des-rias",
@@ -3771,7 +3969,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/swimrun-au-pays-des-rias",
 "lat": 47.795818,
-"lng": -3.58491
+"lng": -3.58491,
+"inscr": null
 },
 {
 "id": "la-route-du-louvre",
@@ -3826,7 +4025,8 @@
 "finishers": 3000,
 "fiche": "https://www.finishers.com/course/la-route-du-louvre",
 "lat": 50.6119667,
-"lng": 3.1304899
+"lng": 3.1304899,
+"inscr": null
 },
 {
 "id": "la-plougastell",
@@ -3870,7 +4070,8 @@
 "finishers": 500,
 "fiche": "https://www.finishers.com/course/la-plougastell",
 "lat": 48.37405099999999,
-"lng": -4.369108
+"lng": -4.369108,
+"inscr": null
 },
 {
 "id": "le-saint-e-trail",
@@ -3904,7 +4105,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/le-saint-e-trail",
 "lat": 47.936883,
-"lng": -4.021477
+"lng": -4.021477,
+"inscr": null
 },
 {
 "id": "trail-de-ker-al-lann",
@@ -3988,7 +4190,8 @@
 "finishers": 200,
 "fiche": "https://www.finishers.com/course/trail-de-ker-al-lann",
 "lat": 48.2688879,
-"lng": -2.067511
+"lng": -2.067511,
+"inscr": null
 },
 {
 "id": "ploujan-trail",
@@ -4032,7 +4235,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/ploujan-trail",
 "lat": 48.5765567,
-"lng": -3.8252125
+"lng": -3.8252125,
+"inscr": null
 },
 {
 "id": "trail-de-keriolet",
@@ -4086,7 +4290,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/trail-de-keriolet",
 "lat": 47.872834,
-"lng": -3.920734
+"lng": -3.920734,
+"inscr": null
 },
 {
 "id": "treflez-court-pour-lukraine",
@@ -4131,7 +4336,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/treflez-court-pour-lukraine",
 "lat": 48.622712,
-"lng": -4.261096000000001
+"lng": -4.261096000000001,
+"inscr": null
 },
 {
 "id": "triathlon-de-bosmeleac",
@@ -4195,7 +4401,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/triathlon-de-bosmeleac",
 "lat": 48.31159,
-"lng": -2.87279
+"lng": -2.87279,
+"inscr": null
 },
 {
 "id": "triathlon-de-quimper",
@@ -4229,7 +4436,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/triathlon-de-quimper",
 "lat": 47.9887483,
-"lng": -4.1121142
+"lng": -4.1121142,
+"inscr": null
 },
 {
 "id": "la-presquilienne-crozon",
@@ -4284,7 +4492,8 @@
 "finishers": 400,
 "fiche": "https://www.finishers.com/course/la-presquilienne-crozon",
 "lat": 48.253299,
-"lng": -4.432708
+"lng": -4.432708,
+"inscr": null
 },
 {
 "id": "marathon-de-la-loire",
@@ -4349,7 +4558,15 @@
 "finishers": 6000,
 "fiche": "https://www.finishers.com/course/marathon-de-la-loire",
 "lat": 47.260135,
-"lng": -0.08089299999999999
+"lng": -0.08089299999999999,
+"inscr": {
+"etat": "ouvert",
+"ouverture": null,
+"remplissage": null,
+"prix_min": null,
+"lien": "https://www.finishers.com/book/event/auJkR",
+"source": "Finishers"
+}
 },
 {
 "id": "trail-de-guerledan",
@@ -4493,7 +4710,8 @@
 "finishers": 1000,
 "fiche": "https://www.finishers.com/course/trail-de-guerledan",
 "lat": 48.211396,
-"lng": -3.1265652
+"lng": -3.1265652,
+"inscr": null
 },
 {
 "id": "course-du-train-patates",
@@ -4538,7 +4756,8 @@
 "finishers": 500,
 "fiche": "https://www.finishers.com/course/course-du-train-patates",
 "lat": 48.498961,
-"lng": -4.418542
+"lng": -4.418542,
+"inscr": null
 },
 {
 "id": "diaoulman-pontivy",
@@ -4613,7 +4832,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/diaoulman-pontivy",
 "lat": 48.066152,
-"lng": -2.967056
+"lng": -2.967056,
+"inscr": null
 },
 {
 "id": "cap-iroise",
@@ -4658,7 +4878,8 @@
 "finishers": 500,
 "fiche": "https://www.finishers.com/course/cap-iroise",
 "lat": 48.541462,
-"lng": -4.657761
+"lng": -4.657761,
+"inscr": null
 },
 {
 "id": "triathlon-sables-et-cap",
@@ -4702,7 +4923,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/triathlon-sables-et-cap",
 "lat": 48.628222,
-"lng": -2.364998
+"lng": -2.364998,
+"inscr": null
 },
 {
 "id": "triathlon-du-lac-au-duc",
@@ -4746,7 +4968,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/triathlon-du-lac-au-duc",
 "lat": 47.957604,
-"lng": -2.439187
+"lng": -2.439187,
+"inscr": null
 },
 {
 "id": "defi-du-scorff",
@@ -4810,7 +5033,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/defi-du-scorff",
 "lat": 47.8345308,
-"lng": -3.4005114
+"lng": -3.4005114,
+"inscr": null
 },
 {
 "id": "24h-vertical-challenge",
@@ -4844,7 +5068,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/24h-vertical-challenge",
 "lat": 48.4376,
-"lng": -4.23433
+"lng": -4.23433,
+"inscr": null
 },
 {
 "id": "foulees-surzuroises",
@@ -4899,7 +5124,8 @@
 "finishers": 100,
 "fiche": "https://www.finishers.com/course/foulees-surzuroises",
 "lat": 47.571451,
-"lng": -2.640967
+"lng": -2.640967,
+"inscr": null
 },
 {
 "id": "trail-bro-montroulez",
@@ -4943,7 +5169,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/trail-bro-montroulez",
 "lat": 48.5765567,
-"lng": -3.8252125
+"lng": -3.8252125,
+"inscr": null
 },
 {
 "id": "moelan-sur-trail",
@@ -4987,7 +5214,8 @@
 "finishers": 300,
 "fiche": "https://www.finishers.com/course/moelan-sur-trail",
 "lat": 47.8136543,
-"lng": -3.627105
+"lng": -3.627105,
+"inscr": null
 },
 {
 "id": "defi-4hrs-foulees-12km-de-la-forteresse-de-largoet",
@@ -5061,7 +5289,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/defi-4hrs-foulees-12km-de-la-forteresse-de-largoet",
 "lat": 47.73155,
-"lng": -2.59055
+"lng": -2.59055,
+"inscr": null
 },
 {
 "id": "marathon-de-loudeac-pontivy",
@@ -5135,7 +5364,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/marathon-de-loudeac-pontivy",
 "lat": 47.74817,
-"lng": -3.37177
+"lng": -3.37177,
+"inscr": null
 },
 {
 "id": "marathon-loudeac-pontivy",
@@ -5209,7 +5439,8 @@
 "finishers": 1000,
 "fiche": "https://www.finishers.com/course/marathon-loudeac-pontivy",
 "lat": 48.066152,
-"lng": -2.967056
+"lng": -2.967056,
+"inscr": null
 },
 {
 "id": "trail-des-ebihens",
@@ -5243,7 +5474,8 @@
 "finishers": 900,
 "fiche": "https://www.finishers.com/course/trail-des-ebihens",
 "lat": 48.59734,
-"lng": -2.190028
+"lng": -2.190028,
+"inscr": null
 },
 {
 "id": "triathlon-inizys-mutuelle-de-cornouaille",
@@ -5287,7 +5519,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/triathlon-inizys-mutuelle-de-cornouaille",
 "lat": 47.893746,
-"lng": -4.011527000000001
+"lng": -4.011527000000001,
+"inscr": null
 },
 {
 "id": "brest-court",
@@ -5341,7 +5574,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/brest-court",
 "lat": 48.390394,
-"lng": -4.486076
+"lng": -4.486076,
+"inscr": null
 },
 {
 "id": "ruzboutrail",
@@ -5385,52 +5619,8 @@
 "finishers": 100,
 "fiche": "https://www.finishers.com/course/ruzboutrail",
 "lat": 48.7125311,
-"lng": -3.8118989
-},
-{
-"id": "foulees-landerneennes",
-"nom": "Foulées Landernéennes",
-"debut": "2027-06-02",
-"fin": "2027-06-02",
-"statut": "tba",
-"ville": "Landerneau",
-"dept": "29",
-"region": "Bretagne",
-"portee": "29",
-"type": "Trail",
-"disciplines": [
-"road",
-"trail"
-],
-"epreuves": [
-{
-"nom": "Course sur route 15 km",
-"km": 15.0,
-"date": "2027-06-02",
-"heure": null,
-"d+": null,
-"prix": null,
-"finishers": 0,
-"inscription": null
-},
-{
-"nom": "Trail 6 km",
-"km": 6.0,
-"date": "2027-06-02",
-"heure": null,
-"d+": null,
-"prix": null,
-"finishers": 100,
-"inscription": null
-}
-],
-"site": "https://footinglanderneen.wixsite.com/footing",
-"inscription": null,
-"facebook": "https://www.facebook.com/Footing-Landern%C3%A9en-102171641278565",
-"finishers": 100,
-"fiche": "https://www.finishers.com/course/foulees-landerneennes",
-"lat": 48.4536826,
-"lng": -4.2564215
+"lng": -3.8118989,
+"inscr": null
 },
 {
 "id": "relais-de-l-hippodrome",
@@ -5474,7 +5664,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/relais-de-l-hippodrome",
 "lat": 48.57208,
-"lng": -4.32229
+"lng": -4.32229,
+"inscr": null
 },
 {
 "id": "trail-du-pouldu",
@@ -5518,7 +5709,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/trail-du-pouldu",
 "lat": 47.795818,
-"lng": -3.58491
+"lng": -3.58491,
+"inscr": null
 },
 {
 "id": "trail-de-lodet",
@@ -5583,7 +5775,8 @@
 "finishers": 200,
 "fiche": "https://www.finishers.com/course/trail-de-lodet",
 "lat": 48.025883,
-"lng": -4.020009
+"lng": -4.020009,
+"inscr": null
 },
 {
 "id": "triathlon-cote-de-granit-rose",
@@ -5660,7 +5853,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/triathlon-cote-de-granit-rose",
 "lat": 48.833074,
-"lng": -3.5135209
+"lng": -3.5135209,
+"inscr": null
 },
 {
 "id": "triathlon-de-saint-malo",
@@ -5704,7 +5898,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/triathlon-de-saint-malo",
 "lat": 48.649337,
-"lng": -2.025674
+"lng": -2.025674,
+"inscr": null
 },
 {
 "id": "brest-running-tour",
@@ -5758,7 +5953,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/brest-running-tour",
 "lat": 48.390394,
-"lng": -4.486076
+"lng": -4.486076,
+"inscr": null
 },
 {
 "id": "courses-du-pays-glazik",
@@ -5802,7 +5998,8 @@
 "finishers": 300,
 "fiche": "https://www.finishers.com/course/courses-du-pays-glazik",
 "lat": 48.1003866,
-"lng": -4.0239205
+"lng": -4.0239205,
+"inscr": null
 },
 {
 "id": "triathlon-de-lorient",
@@ -5846,7 +6043,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/triathlon-de-lorient",
 "lat": 47.74817,
-"lng": -3.37177
+"lng": -3.37177,
+"inscr": null
 },
 {
 "id": "kemperloise",
@@ -5890,7 +6088,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/kemperloise",
 "lat": 47.87258600000001,
-"lng": -3.547546
+"lng": -3.547546,
+"inscr": null
 },
 {
 "id": "nordic-walking-torche",
@@ -5925,7 +6124,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/nordic-walking-torche",
 "lat": 47.840853,
-"lng": -4.283583999999999
+"lng": -4.283583999999999,
+"inscr": null
 },
 {
 "id": "trail-de-la-penze",
@@ -5969,7 +6169,8 @@
 "finishers": 200,
 "fiche": "https://www.finishers.com/course/trail-de-la-penze",
 "lat": 48.551105,
-"lng": -3.962338
+"lng": -3.962338,
+"inscr": null
 },
 {
 "id": "marathon-de-la-liberte",
@@ -6044,7 +6245,8 @@
 "finishers": 3000,
 "fiche": "https://www.finishers.com/course/marathon-de-la-liberte",
 "lat": 49.182863,
-"lng": -0.370679
+"lng": -0.370679,
+"inscr": null
 },
 {
 "id": "l-aquarantec",
@@ -6088,7 +6290,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/l-aquarantec",
 "lat": 48.6677,
-"lng": -3.91416
+"lng": -3.91416,
+"inscr": null
 },
 {
 "id": "la-littorale",
@@ -6133,7 +6336,8 @@
 "finishers": 400,
 "fiche": "https://www.finishers.com/course/la-littorale",
 "lat": 48.3472286,
-"lng": -4.7033772
+"lng": -4.7033772,
+"inscr": null
 },
 {
 "id": "6-heures-des-korrigans",
@@ -6177,7 +6381,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/6-heures-des-korrigans",
 "lat": 47.993758,
-"lng": -3.43279
+"lng": -3.43279,
+"inscr": null
 },
 {
 "id": "dix-de-trefle",
@@ -6221,7 +6426,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/dix-de-trefle",
 "lat": 48.536682,
-"lng": -4.311663
+"lng": -4.311663,
+"inscr": null
 },
 {
 "id": "foulees-nature-de-coray",
@@ -6265,7 +6471,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/foulees-nature-de-coray",
 "lat": 48.060832,
-"lng": -3.830331
+"lng": -3.830331,
+"inscr": null
 },
 {
 "id": "les-amoureux-de-trezien",
@@ -6300,7 +6507,8 @@
 "finishers": 100,
 "fiche": "https://www.finishers.com/course/les-amoureux-de-trezien",
 "lat": 48.433925,
-"lng": -4.730869999999999
+"lng": -4.730869999999999,
+"inscr": null
 },
 {
 "id": "les-3h-de-plum",
@@ -6355,7 +6563,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/les-3h-de-plum",
 "lat": 48.357962,
-"lng": -2.12467
+"lng": -2.12467,
+"inscr": null
 },
 {
 "id": "s-ty-trail",
@@ -6400,7 +6609,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/s-ty-trail",
 "lat": 47.96711800000001,
-"lng": -3.937054
+"lng": -3.937054,
+"inscr": null
 },
 {
 "id": "corrida-de-langueux",
@@ -6476,7 +6686,8 @@
 "finishers": 1000,
 "fiche": "https://www.finishers.com/course/corrida-de-langueux",
 "lat": 48.494183,
-"lng": -2.714449
+"lng": -2.714449,
+"inscr": null
 },
 {
 "id": "relais-pour-la-ligue",
@@ -6511,7 +6722,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/relais-pour-la-ligue",
 "lat": 48.101097,
-"lng": -1.795384
+"lng": -1.795384,
+"inscr": null
 },
 {
 "id": "color-race",
@@ -6555,7 +6767,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/color-race",
 "lat": 47.90392,
-"lng": -3.57764
+"lng": -3.57764,
+"inscr": null
 },
 {
 "id": "le-cabri-pont-labbe",
@@ -6599,7 +6812,8 @@
 "finishers": 300,
 "fiche": "https://www.finishers.com/course/le-cabri-pont-labbe",
 "lat": 47.8643578,
-"lng": -4.2216865
+"lng": -4.2216865,
+"inscr": null
 },
 {
 "id": "trail-des-remparts-de-vannes",
@@ -6664,7 +6878,8 @@
 "finishers": 300,
 "fiche": "https://www.finishers.com/course/trail-des-remparts-de-vannes",
 "lat": 47.658236,
-"lng": -2.760847
+"lng": -2.760847,
+"inscr": null
 },
 {
 "id": "tribreizh",
@@ -6698,7 +6913,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/tribreizh",
 "lat": 48.4057,
-"lng": -4.07836
+"lng": -4.07836,
+"inscr": null
 },
 {
 "id": "festy-tour",
@@ -6733,7 +6949,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/festy-tour",
 "lat": 48.498961,
-"lng": -4.418542
+"lng": -4.418542,
+"inscr": null
 },
 {
 "id": "ultra-marin-vannes",
@@ -6828,7 +7045,8 @@
 "finishers": 1000,
 "fiche": "https://www.finishers.com/course/ultra-marin-vannes",
 "lat": 47.658236,
-"lng": -2.760847
+"lng": -2.760847,
+"inscr": null
 },
 {
 "id": "rando-muco",
@@ -6903,7 +7121,8 @@
 "finishers": 200,
 "fiche": "https://www.finishers.com/course/rando-muco",
 "lat": 48.543647,
-"lng": -3.395606
+"lng": -3.395606,
+"inscr": null
 },
 {
 "id": "t24-breizh",
@@ -6937,7 +7156,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/t24-breizh",
 "lat": 48.6677,
-"lng": -3.91416
+"lng": -3.91416,
+"inscr": null
 },
 {
 "id": "marathon-du-finistere-la-transleonarde",
@@ -7003,7 +7223,8 @@
 "finishers": 600,
 "fiche": "https://www.finishers.com/course/marathon-du-finistere-la-transleonarde",
 "lat": 48.6593244,
-"lng": -4.2179568
+"lng": -4.2179568,
+"inscr": null
 },
 {
 "id": "ti-moon-trail",
@@ -7038,7 +7259,8 @@
 "finishers": 100,
 "fiche": "https://www.finishers.com/course/ti-moon-trail",
 "lat": 47.856372,
-"lng": -3.744641
+"lng": -3.744641,
+"inscr": null
 },
 {
 "id": "trail-du-bout-du-monde",
@@ -7112,7 +7334,8 @@
 "finishers": 700,
 "fiche": "https://www.finishers.com/course/trail-du-bout-du-monde",
 "lat": 48.3365969,
-"lng": -4.6143849
+"lng": -4.6143849,
+"inscr": null
 },
 {
 "id": "triathlon-du-val-andre",
@@ -7187,7 +7410,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/triathlon-du-val-andre",
 "lat": 48.585676,
-"lng": -2.54087
+"lng": -2.54087,
+"inscr": null
 },
 {
 "id": "tour-de-lile-de-batz",
@@ -7231,7 +7455,8 @@
 "finishers": 900,
 "fiche": "https://www.finishers.com/course/tour-de-lile-de-batz",
 "lat": 48.740682,
-"lng": -4.0077218
+"lng": -4.0077218,
+"inscr": null
 },
 {
 "id": "triskel-race",
@@ -7265,7 +7490,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/triskel-race",
 "lat": 47.7810294,
-"lng": -3.512637
+"lng": -3.512637,
+"inscr": null
 },
 {
 "id": "swimrun-de-saint-pabu",
@@ -7309,7 +7535,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/swimrun-de-saint-pabu",
 "lat": 48.56495,
-"lng": -4.60034
+"lng": -4.60034,
+"inscr": null
 },
 {
 "id": "la-saint-martinoise",
@@ -7354,7 +7581,8 @@
 "finishers": 200,
 "fiche": "https://www.finishers.com/course/la-saint-martinoise",
 "lat": 48.5770862,
-"lng": -3.855589599999999
+"lng": -3.855589599999999,
+"inscr": null
 },
 {
 "id": "trail-de-landudal-2",
@@ -7419,7 +7647,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/trail-de-landudal-2",
 "lat": 48.06303399999999,
-"lng": -3.978094
+"lng": -3.978094,
+"inscr": null
 },
 {
 "id": "triathlon-de-plouescat",
@@ -7453,7 +7682,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/triathlon-de-plouescat",
 "lat": 48.6593244,
-"lng": -4.2179568
+"lng": -4.2179568,
+"inscr": null
 },
 {
 "id": "trail-de-guerlesquin",
@@ -7507,7 +7737,8 @@
 "finishers": 100,
 "fiche": "https://www.finishers.com/course/trail-de-guerlesquin",
 "lat": 48.5178218,
-"lng": -3.585771599999999
+"lng": -3.585771599999999,
+"inscr": null
 },
 {
 "id": "20km-de-la-cote-de-granit-rose",
@@ -7562,7 +7793,8 @@
 "finishers": 1000,
 "fiche": "https://www.finishers.com/course/20km-de-la-cote-de-granit-rose",
 "lat": 48.769253,
-"lng": -3.566092
+"lng": -3.566092,
+"inscr": null
 },
 {
 "id": "trail-de-locunole",
@@ -7616,7 +7848,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/trail-de-locunole",
 "lat": 47.936372,
-"lng": -3.478441
+"lng": -3.478441,
+"inscr": null
 },
 {
 "id": "gp-des-trois-ormes-landudec",
@@ -7680,7 +7913,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/gp-des-trois-ormes-landudec",
 "lat": 48.001244,
-"lng": -4.3397445
+"lng": -4.3397445,
+"inscr": null
 },
 {
 "id": "marathon-de-st-andre-des-eaux",
@@ -7714,7 +7948,8 @@
 "finishers": 100,
 "fiche": "https://www.finishers.com/course/marathon-de-st-andre-des-eaux",
 "lat": 48.37183,
-"lng": -2.01035
+"lng": -2.01035,
+"inscr": null
 },
 {
 "id": "circuit-des-sangliers",
@@ -7768,7 +8003,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/circuit-des-sangliers",
 "lat": 48.36755489999999,
-"lng": -3.7445517
+"lng": -3.7445517,
+"inscr": null
 },
 {
 "id": "montee-du-menez-hom",
@@ -7823,7 +8059,8 @@
 "finishers": 200,
 "fiche": "https://www.finishers.com/course/montee-du-menez-hom",
 "lat": 48.245993,
-"lng": -4.3167989
+"lng": -4.3167989,
+"inscr": null
 },
 {
 "id": "diwan-express",
@@ -7887,7 +8124,8 @@
 "finishers": 100,
 "fiche": "https://www.finishers.com/course/diwan-express",
 "lat": 48.6795486,
-"lng": -3.9965622
+"lng": -3.9965622,
+"inscr": null
 },
 {
 "id": "grand-raid-des-pyrenees",
@@ -7991,7 +8229,8 @@
 "finishers": 800,
 "fiche": "https://www.finishers.com/course/grand-raid-des-pyrenees",
 "lat": 42.83038200000001,
-"lng": 0.325556
+"lng": 0.325556,
+"inscr": null
 },
 {
 "id": "les-etoiles-de-la-baie",
@@ -8025,7 +8264,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/les-etoiles-de-la-baie",
 "lat": 47.840853,
-"lng": -4.283583999999999
+"lng": -4.283583999999999,
+"inscr": null
 },
 {
 "id": "semi-marathon-cancale-st-malo",
@@ -8059,7 +8299,8 @@
 "finishers": 3000,
 "fiche": "https://www.finishers.com/course/semi-marathon-cancale-st-malo",
 "lat": 48.649337,
-"lng": -2.025674
+"lng": -2.025674,
+"inscr": null
 },
 {
 "id": "triathlon-du-pays-de-quimperle",
@@ -8113,7 +8354,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/triathlon-du-pays-de-quimperle",
 "lat": 47.87258600000001,
-"lng": -3.547546
+"lng": -3.547546,
+"inscr": null
 },
 {
 "id": "utmb",
@@ -8217,7 +8459,8 @@
 "finishers": 1000,
 "fiche": "https://www.finishers.com/course/utmb",
 "lat": 45.923697,
-"lng": 6.869433
+"lng": 6.869433,
+"inscr": null
 },
 {
 "id": "la-biskoulenn",
@@ -8261,7 +8504,15 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/la-biskoulenn",
 "lat": 48.4476378,
-"lng": -4.417832400000001
+"lng": -4.417832400000001,
+"inscr": {
+"etat": "ouvert",
+"ouverture": null,
+"remplissage": null,
+"prix_min": null,
+"lien": "https://www.finishers.com/book/event/qjzDj",
+"source": "Finishers"
+}
 },
 {
 "id": "foulees-o2-l-air",
@@ -8306,7 +8557,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/foulees-o2-l-air",
 "lat": 48.74561,
-"lng": -3.07112
+"lng": -3.07112,
+"inscr": null
 },
 {
 "id": "boucles-de-saint-thonan",
@@ -8351,7 +8603,8 @@
 "finishers": 300,
 "fiche": "https://www.finishers.com/course/boucles-de-saint-thonan",
 "lat": 48.4734991,
-"lng": -4.328123
+"lng": -4.328123,
+"inscr": null
 },
 {
 "id": "marathon-du-medoc",
@@ -8385,7 +8638,8 @@
 "finishers": 8000,
 "fiche": "https://www.finishers.com/course/marathon-du-medoc",
 "lat": 45.199585,
-"lng": -0.746212
+"lng": -0.746212,
+"inscr": null
 },
 {
 "id": "tri-alre-race",
@@ -8419,7 +8673,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/tri-alre-race",
 "lat": 47.6660213,
-"lng": -2.9791047
+"lng": -2.9791047,
+"inscr": null
 },
 {
 "id": "odyssea-brest",
@@ -8484,7 +8739,8 @@
 "finishers": 1000,
 "fiche": "https://www.finishers.com/course/odyssea-brest",
 "lat": 48.390394,
-"lng": -4.486076
+"lng": -4.486076,
+"inscr": null
 },
 {
 "id": "l-echappee-en-cornouaille",
@@ -8539,7 +8795,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/l-echappee-en-cornouaille",
 "lat": 47.85874210000001,
-"lng": -3.8774171
+"lng": -3.8774171,
+"inscr": null
 },
 {
 "id": "grand-raid-finistere",
@@ -8633,7 +8890,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/grand-raid-finistere",
 "lat": 48.22536299999999,
-"lng": -4.370337
+"lng": -4.370337,
+"inscr": null
 },
 {
 "id": "triathlon-swimrun-dinard-cote-d-emeraude",
@@ -8769,7 +9027,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/triathlon-swimrun-dinard-cote-d-emeraude",
 "lat": 48.63433,
-"lng": -2.10939
+"lng": -2.10939,
+"inscr": null
 },
 {
 "id": "semi-marathon-auray-vannes",
@@ -8824,7 +9083,8 @@
 "finishers": 2000,
 "fiche": "https://www.finishers.com/course/semi-marathon-auray-vannes",
 "lat": 47.6660213,
-"lng": -2.9791047
+"lng": -2.9791047,
+"inscr": null
 },
 {
 "id": "les-foulees-bleues",
@@ -8868,7 +9128,8 @@
 "finishers": 700,
 "fiche": "https://www.finishers.com/course/les-foulees-bleues",
 "lat": 47.872834,
-"lng": -3.920734
+"lng": -3.920734,
+"inscr": null
 },
 {
 "id": "defi-du-jerzual",
@@ -8913,7 +9174,8 @@
 "finishers": 1000,
 "fiche": "https://www.finishers.com/course/defi-du-jerzual",
 "lat": 48.454366,
-"lng": -2.047327
+"lng": -2.047327,
+"inscr": null
 },
 {
 "id": "trail-du-camp-de-ce",
@@ -8958,7 +9220,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/trail-du-camp-de-ce",
 "lat": 48.56401899999999,
-"lng": -4.337081
+"lng": -4.337081,
+"inscr": null
 },
 {
 "id": "marathon-de-vannes",
@@ -9042,7 +9305,15 @@
 "finishers": 2000,
 "fiche": "https://www.finishers.com/course/marathon-de-vannes",
 "lat": 47.658236,
-"lng": -2.760847
+"lng": -2.760847,
+"inscr": {
+"etat": "ouvert",
+"ouverture": null,
+"remplissage": null,
+"prix_min": null,
+"lien": "https://www.finishers.com/book/event/PpEk2",
+"source": "Finishers"
+}
 },
 {
 "id": "paris-versailles",
@@ -9076,7 +9347,8 @@
 "finishers": 21000,
 "fiche": "https://www.finishers.com/course/paris-versailles",
 "lat": 48.8048649,
-"lng": 2.1203554
+"lng": 2.1203554,
+"inscr": null
 },
 {
 "id": "marathon-bleu-finistere",
@@ -9130,7 +9402,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/marathon-bleu-finistere",
 "lat": 48.3472286,
-"lng": -4.7033772
+"lng": -4.7033772,
+"inscr": null
 },
 {
 "id": "ultra-vilain-trail",
@@ -9184,7 +9457,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/ultra-vilain-trail",
 "lat": 47.518693,
-"lng": -2.303114
+"lng": -2.303114,
+"inscr": null
 },
 {
 "id": "trail-de-la-mignonne",
@@ -9238,7 +9512,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/trail-de-la-mignonne",
 "lat": 48.39996,
-"lng": -4.22733
+"lng": -4.22733,
+"inscr": null
 },
 {
 "id": "tout-rennes-court",
@@ -9293,7 +9568,8 @@
 "finishers": 5000,
 "fiche": "https://www.finishers.com/course/tout-rennes-court",
 "lat": 48.1143843,
-"lng": -1.6694938
+"lng": -1.6694938,
+"inscr": null
 },
 {
 "id": "run-in-lyon",
@@ -9367,7 +9643,15 @@
 "finishers": 13000,
 "fiche": "https://www.finishers.com/course/run-in-lyon",
 "lat": 45.7605474,
-"lng": 4.861117699999999
+"lng": 4.861117699999999,
+"inscr": {
+"etat": "ouvert",
+"ouverture": null,
+"remplissage": null,
+"prix_min": null,
+"lien": "https://www.finishers.com/book/event/8zVFq",
+"source": "Finishers"
+}
 },
 {
 "id": "trail-de-la-baie-du-kernic",
@@ -9431,7 +9715,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/trail-de-la-baie-du-kernic",
 "lat": 48.6593244,
-"lng": -4.2179568
+"lng": -4.2179568,
+"inscr": null
 },
 {
 "id": "la-vannetaise",
@@ -9465,7 +9750,8 @@
 "finishers": 3000,
 "fiche": "https://www.finishers.com/course/la-vannetaise",
 "lat": 47.658236,
-"lng": -2.760847
+"lng": -2.760847,
+"inscr": null
 },
 {
 "id": "cour-rire",
@@ -9531,7 +9817,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/cour-rire",
 "lat": 48.3378115,
-"lng": -1.6398538
+"lng": -1.6398538,
+"inscr": null
 },
 {
 "id": "locque-noz-trail",
@@ -9575,7 +9862,8 @@
 "finishers": 100,
 "fiche": "https://www.finishers.com/course/locque-noz-trail",
 "lat": 48.624677,
-"lng": -3.860555
+"lng": -3.860555,
+"inscr": null
 },
 {
 "id": "ekiden-de-grenoble",
@@ -9609,7 +9897,8 @@
 "finishers": 4000,
 "fiche": "https://www.finishers.com/course/ekiden-de-grenoble",
 "lat": 45.1906081,
-"lng": 5.726845
+"lng": 5.726845,
+"inscr": null
 },
 {
 "id": "la-leclerc-gouesnou-brest-metropole",
@@ -9654,7 +9943,15 @@
 "finishers": 300,
 "fiche": "https://www.finishers.com/course/la-leclerc-gouesnou-brest-metropole",
 "lat": 48.390394,
-"lng": -4.486076
+"lng": -4.486076,
+"inscr": {
+"etat": "ouvert",
+"ouverture": null,
+"remplissage": null,
+"prix_min": null,
+"lien": "https://www.finishers.com/book/event/BBhaf",
+"source": "Finishers"
+}
 },
 {
 "id": "marathon-cote-de-lumiere",
@@ -9698,7 +9995,15 @@
 "finishers": 3000,
 "fiche": "https://www.finishers.com/course/marathon-cote-de-lumiere",
 "lat": 46.69777699999999,
-"lng": -1.944529
+"lng": -1.944529,
+"inscr": {
+"etat": "ouvert",
+"ouverture": null,
+"remplissage": null,
+"prix_min": null,
+"lien": "https://www.finishers.com/book/event/ghEC2",
+"source": "Finishers"
+}
 },
 {
 "id": "le-marathon-vert-rennes-groupe-interaction",
@@ -9773,7 +10078,8 @@
 "finishers": 1000,
 "fiche": "https://www.finishers.com/course/le-marathon-vert-rennes-groupe-interaction",
 "lat": 48.1143843,
-"lng": -1.6694938
+"lng": -1.6694938,
+"inscr": null
 },
 {
 "id": "kastell-trail-de-plomelin",
@@ -9817,7 +10123,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/kastell-trail-de-plomelin",
 "lat": 47.907534,
-"lng": -4.149385000000001
+"lng": -4.149385000000001,
+"inscr": null
 },
 {
 "id": "festival-des-templiers",
@@ -10012,7 +10319,15 @@
 "finishers": 2000,
 "fiche": "https://www.finishers.com/course/festival-des-templiers",
 "lat": 44.100575,
-"lng": 3.077801
+"lng": 3.077801,
+"inscr": {
+"etat": "ouvert",
+"ouverture": null,
+"remplissage": null,
+"prix_min": null,
+"lien": "https://www.finishers.com/book/event/uWADW",
+"source": "Finishers"
+}
 },
 {
 "id": "trail-dhalloween",
@@ -10066,7 +10381,8 @@
 "finishers": 100,
 "fiche": "https://www.finishers.com/course/trail-dhalloween",
 "lat": 48.4550634,
-"lng": -4.3379325
+"lng": -4.3379325,
+"inscr": null
 },
 {
 "id": "corrida-landivisiau",
@@ -10110,7 +10426,8 @@
 "finishers": 300,
 "fiche": "https://www.finishers.com/course/corrida-landivisiau",
 "lat": 48.510131,
-"lng": -4.073265
+"lng": -4.073265,
+"inscr": null
 },
 {
 "id": "trail-de-pleyben",
@@ -10165,7 +10482,8 @@
 "finishers": 200,
 "fiche": "https://www.finishers.com/course/trail-de-pleyben",
 "lat": 48.225451,
-"lng": -3.967947999999999
+"lng": -3.967947999999999,
+"inscr": null
 },
 {
 "id": "ekiden-de-bretagne",
@@ -10199,7 +10517,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/ekiden-de-bretagne",
 "lat": 48.649337,
-"lng": -2.025674
+"lng": -2.025674,
+"inscr": null
 },
 {
 "id": "marseille-cassis",
@@ -10233,7 +10552,15 @@
 "finishers": 18000,
 "fiche": "https://www.finishers.com/course/marseille-cassis",
 "lat": 43.2966941,
-"lng": 5.3610825
+"lng": 5.3610825,
+"inscr": {
+"etat": "ouvert",
+"ouverture": null,
+"remplissage": null,
+"prix_min": null,
+"lien": "https://www.finishers.com/book/event/gvACp",
+"source": "Finishers"
+}
 },
 {
 "id": "foulees-pluguffanaises",
@@ -10267,7 +10594,8 @@
 "finishers": 200,
 "fiche": "https://www.finishers.com/course/foulees-pluguffanaises",
 "lat": 47.980989,
-"lng": -4.179215999999999
+"lng": -4.179215999999999,
+"inscr": null
 },
 {
 "id": "st-pol-de-leon-morlaix",
@@ -10311,7 +10639,8 @@
 "finishers": 2000,
 "fiche": "https://www.finishers.com/course/st-pol-de-leon-morlaix",
 "lat": 48.5765567,
-"lng": -3.8252125
+"lng": -3.8252125,
+"inscr": null
 },
 {
 "id": "marathon-nice-cannes",
@@ -10375,7 +10704,8 @@
 "finishers": 4000,
 "fiche": "https://www.finishers.com/course/marathon-nice-cannes",
 "lat": 43.6977066,
-"lng": 7.270324800000001
+"lng": 7.270324800000001,
+"inscr": null
 },
 {
 "id": "plogastrail",
@@ -10440,7 +10770,8 @@
 "finishers": 200,
 "fiche": "https://www.finishers.com/course/plogastrail",
 "lat": 47.9829203,
-"lng": -4.2703101
+"lng": -4.2703101,
+"inscr": null
 },
 {
 "id": "landerneau-urban-trail",
@@ -10484,7 +10815,8 @@
 "finishers": 600,
 "fiche": "https://www.finishers.com/course/landerneau-urban-trail",
 "lat": 48.4536826,
-"lng": -4.2564215
+"lng": -4.2564215,
+"inscr": null
 },
 {
 "id": "noz-trail-plougastel",
@@ -10528,7 +10860,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/noz-trail-plougastel",
 "lat": 48.37405099999999,
-"lng": -4.369108
+"lng": -4.369108,
+"inscr": null
 },
 {
 "id": "trail-de-la-vallee-des-moulins",
@@ -10572,7 +10905,8 @@
 "finishers": 300,
 "fiche": "https://www.finishers.com/course/trail-de-la-vallee-des-moulins",
 "lat": 48.579744,
-"lng": -4.211148
+"lng": -4.211148,
+"inscr": null
 },
 {
 "id": "marathon-du-beaujolais-ag2r-la-mondiale",
@@ -10669,7 +11003,8 @@
 "finishers": 6000,
 "fiche": "https://www.finishers.com/course/marathon-du-beaujolais-ag2r-la-mondiale",
 "lat": 45.9905344,
-"lng": 4.738449999999999
+"lng": 4.738449999999999,
+"inscr": null
 },
 {
 "id": "la-course-des-mariannes",
@@ -10704,7 +11039,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/la-course-des-mariannes",
 "lat": 48.253299,
-"lng": -4.432708
+"lng": -4.432708,
+"inscr": null
 },
 {
 "id": "la-creative-chantepie",
@@ -10738,7 +11074,8 @@
 "finishers": 1000,
 "fiche": "https://www.finishers.com/course/la-creative-chantepie",
 "lat": 48.09001259999999,
-"lng": -1.6267407
+"lng": -1.6267407,
+"inscr": null
 },
 {
 "id": "saintelyon",
@@ -10862,7 +11199,15 @@
 "finishers": 6000,
 "fiche": "https://www.finishers.com/course/saintelyon",
 "lat": 45.7605474,
-"lng": 4.861117699999999
+"lng": 4.861117699999999,
+"inscr": {
+"etat": "ouvert",
+"ouverture": null,
+"remplissage": null,
+"prix_min": null,
+"lien": "https://www.finishers.com/book/event/YY7Wz",
+"source": "Finishers"
+}
 },
 {
 "id": "marathon-de-la-rochelle",
@@ -10936,7 +11281,8 @@
 "finishers": 7000,
 "fiche": "https://www.finishers.com/course/marathon-de-la-rochelle",
 "lat": 46.160329,
-"lng": -1.151139
+"lng": -1.151139,
+"inscr": null
 },
 {
 "id": "marathon-de-l-elorn",
@@ -10980,7 +11326,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/marathon-de-l-elorn",
 "lat": 48.4536826,
-"lng": -4.2564215
+"lng": -4.2564215,
+"inscr": null
 },
 {
 "id": "trail-du-loperhethon",
@@ -11034,7 +11381,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/trail-du-loperhethon",
 "lat": 48.37544,
-"lng": -4.30641
+"lng": -4.30641,
+"inscr": null
 },
 {
 "id": "trail-des-collines-bleues",
@@ -11078,7 +11426,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/trail-des-collines-bleues",
 "lat": 48.20163789999999,
-"lng": -4.0941946
+"lng": -4.0941946,
+"inscr": null
 },
 {
 "id": "foulees-redenoises",
@@ -11122,7 +11471,8 @@
 "finishers": null,
 "fiche": "https://www.finishers.com/course/foulees-redenoises",
 "lat": 47.8601249,
-"lng": -3.462004
+"lng": -3.462004,
+"inscr": null
 },
 {
 "id": "les-ribines-de-laber-ildut",
@@ -11177,7 +11527,8 @@
 "finishers": 200,
 "fiche": "https://www.finishers.com/course/les-ribines-de-laber-ildut",
 "lat": 48.433925,
-"lng": -4.730869999999999
+"lng": -4.730869999999999,
+"inscr": null
 },
 {
 "id": "korrida-de-noel",
@@ -11211,7 +11562,8 @@
 "finishers": 400,
 "fiche": "https://www.finishers.com/course/korrida-de-noel",
 "lat": 48.57208,
-"lng": -4.32229
+"lng": -4.32229,
+"inscr": null
 },
 {
 "id": "noz-cavalcade",
@@ -11255,7 +11607,9 @@
 "finishers": 300,
 "fiche": "https://www.finishers.com/course/noz-cavalcade",
 "lat": 48.390394,
-"lng": -4.486076
+"lng": -4.486076,
+"inscr": null
 }
-]
+],
+"inscriptions_maj": "2026-12-30"
 }
